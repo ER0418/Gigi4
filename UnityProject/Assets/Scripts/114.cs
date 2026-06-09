@@ -37,7 +37,7 @@ public class PlayerJump : MonoBehaviour
         if (Input.GetButtonDown("Jump") && isGrounded)
         {
             // 3. 執行跳躍：直接給予向上的瞬間速度
-            rb.velocity = new Vector3(rb.velocity.x, jumpForce, rb.velocity.z);
+            rb.linearVelocity = new Vector3(rb.linearVelocity.x, jumpForce, rb.linearVelocity.z);
             
             // 備用做法：如果你希望使用物理推力，也可以用這行（二選一，通常 velocity 在控制跳躍高度時體感較好）
             // rb.AddForce(Vector3.up * jumpForce, ForceMode.Impulse);

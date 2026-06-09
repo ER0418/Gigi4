@@ -12,6 +12,7 @@ public class Bouncer : MonoBehaviour
     // 當此物體碰撞到其他擁有 Collider 的物體時觸發
     private void OnCollisionEnter(Collision collision)
     {
+        return;
         // 檢查被碰撞的物體是否有 Rigidbody (剛體)
         Rigidbody rb = collision.collider.GetComponent<Rigidbody>();
 
